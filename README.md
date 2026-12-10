@@ -4,7 +4,7 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
 
-![The Mojo Mansion without filters, full screen at 1920x1440](docs/screenshot.png)
+![The Mojo Mansion without filters, full screen at 1920x1440](docs/screenshot-original.png)
 
 **Maui Mallard in Cold Shadow** (Disney Interactive, 1996), the Windows 95 platformer, runs on Windows 10 and 11
 from a folder: full screen at the monitor's resolution, smooth pixel art filters, CD music, nothing installed into

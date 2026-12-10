@@ -4,7 +4,7 @@
 
 [![Support me on Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/xsauroxplayer)
 
-![La Mojo Mansion senza filtri, a schermo intero a 1920x1440](docs/screenshot.png)
+![La Mojo Mansion senza filtri, a schermo intero a 1920x1440](docs/screenshot-original.png)
 
 **Maui Mallard in Cold Shadow** (Disney Interactive, 1996), il platform per Windows 95, gira su Windows 10 e 11 da
 una cartella: schermo intero alla risoluzione del monitor, filtri che smussano la pixel art, musica del CD, niente
