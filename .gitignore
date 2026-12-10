@@ -1,0 +1,12 @@
+# the game and everything made from it
+*.zip
+*.iso
+orig/
+extracted/
+game/
+dist/
+decomp/
+ghidra_project/
+scratch/
+wrapper/build/
+tools/__pycache__/

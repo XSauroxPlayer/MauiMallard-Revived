@@ -1,0 +1,21 @@
+; Our WDIR62F.dll. coldshdw.exe imports WinDirect by ordinal: 2, 3, 7, 9 as in SciTech's WDIR62F.DLL.
+; The WinG names are for GetProcAddress (the game loads WING32.DLL and gets this module); PM is forwarded here
+; by PMPRO62F.dll.
+LIBRARY WDIR62F
+EXPORTS
+    WD_startFullScreen          @2
+    WD_restoreGDI               @3
+    WD_flushEvent               @7
+    WD_setTimerTick             @9
+    WinGBitBlt                  @101
+    WinGCreateBitmap            @102
+    WinGCreateDC                @103
+    WinGCreateHalftoneBrush     @104
+    WinGCreateHalftonePalette   @105
+    WinGGetDIBColorTable        @106
+    WinGGetDIBPointer           @107
+    WinGRecommendDIBFormat      @108
+    WinGSetDIBColorTable        @109
+    WinGStretchBlt              @110
+    PM_int86                    @126
+    PM_mapPhysicalAddr          @116
